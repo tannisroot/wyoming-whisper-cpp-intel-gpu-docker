@@ -1,5 +1,9 @@
-# Wyoming Whisper.cpp for Intel GPUs in Docker
+## YOU SHOULD NOT USE THIS ANYMORE
+*Whisper is an outdated STT model and you shouldn't be using it with Home Assistant.*
 
+*I recommend switching to wyoming-faster-whisper and using the `FluidVoice-Labs/fluid-speech-pro-onnx` model with `onnx-asr` backend instead. Even on a CPU, it's faster than what you would get from Whisper on an Intel GPU, and much more accurate too!*
+
+# Wyoming Whisper.cpp for Intel GPUs in Docker
 Run an Intel GPU-accelerated 
 [Wyoming protocol](https://github.com/rhasspy/wyoming) speech-to-text service
 for your [Home Asssistant](https://github.com/home-assistant/core) in Docker.
